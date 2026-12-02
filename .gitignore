@@ -1,0 +1,20 @@
+# dependências
+node_modules
+
+# build do Next.js
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+
+# variáveis de ambiente
+.env*
+
+# logs
+npm-debug.log*
+
+# sistema
+.DS_Store
+
+# deploy
+.vercel
